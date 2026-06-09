@@ -1,0 +1,22 @@
+:is(h1,h2){
+    font-size: 20px;
+    color: chocolate;
+}
+
+:where(p){
+    margin: 20px;
+    text-align: justify;
+}
+
+section:has(img){
+    background: lightblue;
+}
+
+div:not(.skip){
+    font-size: 50px;
+}
+
+button:disabled{
+    background: rgb(145, 6, 135);
+    color: white;
+}

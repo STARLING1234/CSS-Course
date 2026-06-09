@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.outer{
+    height: 200px;
+    width: 200px;
+    background: linear-gradient(#3F5DD9,#FF0195,#FEA821);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inner{
+    border: 15px solid white;
+    height: 100px;
+    width: 100px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.circle{
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+    border: 10px solid white;
+    /* position: relative; */
+}
+
+.circle::after{
+    content: "  ";
+}

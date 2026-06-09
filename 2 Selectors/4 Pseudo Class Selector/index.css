@@ -1,0 +1,38 @@
+a:visited{
+    color: green;
+}
+
+a:link{
+    color:lightpink;
+}
+
+a:active{
+    color: blue;
+}
+
+h1:hover{
+    cursor: pointer;
+    color: darkorchid;
+}
+
+input:focus{
+    caret-color: tomato;
+    outline: none;
+    border: none;
+    border-bottom: 1px solid black;
+}
+
+p:first-child{
+    color: white;
+    background-color: red;
+}
+
+p:last-child{
+    background-color: purple;
+    color: white;
+}
+
+p:nth-child(2){
+    background-color: black;
+    color: white;
+}

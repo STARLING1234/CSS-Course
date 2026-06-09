@@ -1,0 +1,11 @@
+h1{
+    /* border: 10px solid black; */
+    border-top: 10px solid black;
+    border-bottom: 10px dashed blue;
+    border-left: 10px dotted red;
+    border-right: 10px double green;
+    padding: 100px 50px 25px 0px;
+
+    /* TRBL - Top, Right, Bottom, Left */
+    margin: 100px 50px 25px 0px;
+}

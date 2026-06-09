@@ -1,0 +1,41 @@
+/* section{
+    width: 100%;
+    height: 100vh;
+    background: chocolate;
+} */
+
+/* section{
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(90deg, blue, black, orange, green, purple);
+    background: linear-gradient(to left, blue, black, orange, green, purple);
+} */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* section{
+    height: 100vh;
+    width: 100%;
+    background: radial-gradient(orange, whitesmoke, green);
+} */
+
+section{
+    background-image: url("https://thumbs.dreamstime.com/b/incredibly-beautiful-sunset-sun-lake-sunrise-landscape-panorama-nature-sky-amazing-colorful-clouds-fantasy-design-115177001.jpg");
+    /* background: url("https://thumbs.dreamstime.com/b/incredibly-beautiful-sunset-sun-lake-sunrise-landscape-panorama-nature-sky-amazing-colorful-clouds-fantasy-design-115177001.jpg"); */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 100vh;
+    width: 100%;
+    border: 2px solid black;
+}
+
+/* p{
+    text-align: justify;
+    background: linear-gradient(orange,white,purple,green);
+} */

@@ -1,0 +1,15 @@
+div p{
+    background: yellowgreen;
+}
+
+div>p{
+    color: tomato;
+}
+
+div + p{
+    background: chocolate;
+}
+
+div ~ p {
+    color: blue;
+}

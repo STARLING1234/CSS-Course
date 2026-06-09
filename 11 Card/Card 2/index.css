@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.card-container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+    width: 100%;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .card {
+        height: 250px;
+        width: 250px;
+    }
+    
+    .card-container {
+        justify-content: center;
+    }
+
+    .heading h3 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .card {
+        height: 200px;
+        width: 200px;
+    }
+    
+    .card-container {
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .heading h3 {
+        font-size: 18px;
+    }
+}
+
+.card{
+    height: 300px;
+    width: 300px;
+    border: 1px solid black;
+    overflow: hidden;
+    position: relative;
+}
+
+.card img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: all 0.5s ease;
+}
+
+.card:hover img{
+    transform: scale(1.1);
+    filter: grayscale(1);
+}
+
+.bio{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    transition: all 0.5s ease;
+    text-align: center;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    cursor: pointer;
+}
+
+.bio h1{
+    color: white;
+    font-size: 20px;
+}
+
+.card:hover .bio{
+    opacity: 1;
+}
+
+.heading{
+    text-align: center;
+    margin: 20px 0;
+}
+
+.heading h3{
+    font-size: 24px;
+    color: #333;
+}

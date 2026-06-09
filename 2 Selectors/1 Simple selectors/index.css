@@ -1,0 +1,20 @@
+p{
+    color: red;
+}
+
+#p1{
+    background: black;
+}
+
+.pr1{
+    text-align: center;
+}
+
+#h1,.bt1,div{
+    font-size: 20px;
+    font-weight: 500;
+}
+
+*{
+    background: chocolate;
+}

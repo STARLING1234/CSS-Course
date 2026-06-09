@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+    height: 50px;
+    width: 100%;
+    background: #fafafc;
+}
+
+.nav-container{
+    height: inherit;
+    width: 70%;
+    background: #fafafc;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-contents{
+    font-size: 17px;
+    color: #525252;
+    font-family: "SF Pro Text", "SF Pro Icons", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.announcement{
+    height: 40px;
+    width: 100%;
+    background: #f5f5f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
